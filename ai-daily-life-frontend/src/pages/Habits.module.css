@@ -1,0 +1,1022 @@
+.habitsPage {
+  width: 100%;
+  padding: 10px 5px 35px;
+  color: #1e293b;
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.eyebrow,
+.sectionLabel {
+  display: inline-block;
+  color: #6366f1;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0 0 8px;
+  color: #172033;
+}
+
+.header p {
+  color: #64748b;
+  margin: 0;
+  font-size: 14px;
+}
+
+.headerIcon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  font-size: 32px;
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.25);
+}
+
+/* MESSAGES */
+
+.error,
+.success {
+  padding: 13px 16px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.error {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.success {
+  background: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+}
+
+.error button,
+.success button {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* STATISTICS */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.statCard {
+  background: #ffffff;
+  border: 1px solid #e8ecf4;
+  border-radius: 17px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.035);
+  transition: 0.25s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #eef2ff;
+  font-size: 23px;
+}
+
+.statCard span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.statCard h2 {
+  margin: 5px 0;
+  font-size: 25px;
+  color: #172033;
+  font-weight: 800;
+}
+
+.statCard small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* COMMON CARDS */
+
+.progressCard,
+.formCard,
+.habitSection,
+.achievementSection,
+.analyticsCard,
+.calendarCard {
+  background: #ffffff;
+  border: 1px solid #e8ecf4;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.035);
+  margin-bottom: 22px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.sectionHeader h2,
+.progressHeader h2,
+.calendarHeader h2 {
+  color: #172033;
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.sectionHeader p,
+.progressHeader p,
+.calendarHeader p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 0;
+}
+
+.sectionIcon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: #f1f5f9;
+  border-radius: 13px;
+  font-size: 21px;
+}
+
+/* DAILY PROGRESS */
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.progressPercentage {
+  font-size: 32px;
+  font-weight: 900;
+  color: #6366f1;
+}
+
+.progressTrack {
+  width: 100%;
+  height: 11px;
+  background: #eef2f7;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 18px 0 12px;
+}
+
+.progressFill,
+.achievementProgressFill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #6366f1, #a78bfa);
+  transition: width 0.5s ease;
+}
+
+.progressFooter {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* MAIN CONTENT */
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.5fr);
+  gap: 22px;
+  align-items: start;
+}
+
+/* ADD HABIT FORM */
+
+.formCard {
+  margin-bottom: 22px;
+}
+
+.formCard form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formCard label {
+  font-size: 12px;
+  color: #475569;
+  font-weight: 700;
+  margin: 13px 0 7px;
+}
+
+.formCard input,
+.formCard textarea,
+.formCard select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  color: #334155;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.formCard input:focus,
+.formCard textarea:focus,
+.formCard select:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.formCard textarea {
+  resize: vertical;
+}
+
+.addButton {
+  border: none;
+  padding: 13px;
+  border-radius: 10px;
+  margin-top: 20px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  transition: 0.2s ease;
+}
+
+.addButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(99, 102, 241, 0.25);
+}
+
+.addButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* HABIT LIST */
+
+.habitSection {
+  min-width: 0;
+}
+
+.habitList {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.habitCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid #e8ecf4;
+  border-radius: 14px;
+  transition: 0.2s ease;
+}
+
+.habitCard:hover {
+  border-color: #c7d2fe;
+  background: #fafaff;
+  transform: translateY(-2px);
+}
+
+.habitCard.inactive {
+  opacity: 0.65;
+  background: #f8fafc;
+}
+
+.habitIcon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: grid;
+  place-items: center;
+  background: #eef2ff;
+  border-radius: 13px;
+  font-size: 22px;
+}
+
+.habitInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.habitTitleRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.habitInfo h3 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.habitInfo p {
+  margin: 7px 0 10px;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.habitMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 11px;
+}
+
+.habitMeta span {
+  background: #f1f5f9;
+  color: #64748b;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.activeBadge,
+.pausedBadge,
+.completedBadge {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.activeBadge {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.pausedBadge {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.completedBadge {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* HABIT BUTTONS */
+
+.habitActions {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 90px;
+}
+
+.habitActions button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.completeButton {
+  background: #6366f1;
+  color: white;
+}
+
+.completeButton:hover {
+  background: #4f46e5;
+}
+
+.undoButton {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.pauseButton {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.deleteButton {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.habitActions button:hover {
+  transform: translateY(-1px);
+}
+
+/* EMPTY STATE */
+
+.emptyState {
+  text-align: center;
+  padding: 45px 15px;
+  background: #f8fafc;
+  border-radius: 14px;
+}
+
+.emptyState div {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.emptyState h3 {
+  color: #334155;
+  margin: 0 0 7px;
+}
+
+.emptyState p {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* ACHIEVEMENTS */
+
+.achievementSection {
+  margin-top: 2px;
+}
+
+.achievementScore {
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 15px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.achievementProgress {
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.achievementProgress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.achievementProgress strong {
+  color: #6366f1;
+}
+
+.achievementProgress .progressTrack {
+  height: 8px;
+  margin-bottom: 0;
+}
+
+.achievementProgressFill {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.achievementGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.achievementCard {
+  text-align: center;
+  padding: 21px 13px;
+  border: 1px solid #e8ecf4;
+  border-radius: 15px;
+  transition: 0.25s ease;
+}
+
+.achievementCard:hover {
+  transform: translateY(-4px);
+}
+
+.unlockedAchievement {
+  background: linear-gradient(145deg, #fffbeb, #ffffff);
+  border-color: #fde68a;
+}
+
+.lockedAchievement {
+  background: #f8fafc;
+  filter: grayscale(0.8);
+}
+
+.achievementIcon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.achievementCard h3 {
+  font-size: 13px;
+  font-weight: 800;
+  color: #334155;
+  margin: 0 0 9px;
+}
+
+.achievementCard p {
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.5;
+  min-height: 34px;
+}
+
+.achievementStatus {
+  display: inline-block;
+  margin-top: 7px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.unlockedAchievement .achievementStatus {
+  color: #b45309;
+}
+
+/* WEEKLY ANALYTICS */
+
+.analyticsCard {
+  margin-bottom: 22px;
+}
+
+.weeklyChart {
+  height: 190px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  gap: 12px;
+  padding: 10px 5px 0;
+}
+
+.chartColumn {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  min-width: 0;
+}
+
+.chartValue {
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 800;
+}
+
+.chartBarArea {
+  width: 100%;
+  max-width: 45px;
+  height: 125px;
+  display: flex;
+  align-items: flex-end;
+  background: #f1f5f9;
+  border-radius: 9px 9px 4px 4px;
+  overflow: hidden;
+}
+
+.chartBar {
+  width: 100%;
+  min-height: 4px;
+  border-radius: 8px 8px 4px 4px;
+  background: linear-gradient(180deg, #818cf8, #6366f1);
+  transition: height 0.4s ease;
+}
+
+.chartDay {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.weeklySummary {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #eef2f7;
+}
+
+.weeklySummary div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.weeklySummary strong {
+  font-size: 23px;
+  color: #6366f1;
+}
+
+.weeklySummary span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* MONTHLY CALENDAR */
+
+.calendarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.monthNavigation {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.monthNavigation strong {
+  font-size: 13px;
+  color: #334155;
+  white-space: nowrap;
+}
+
+.monthNavigation button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: white;
+  color: #6366f1;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.monthNavigation button:hover {
+  background: #eef2ff;
+}
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.calendarWeekday {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 9px 0;
+}
+
+.calendarDay,
+.calendarEmpty {
+  min-height: 65px;
+  border-radius: 10px;
+}
+
+.calendarDay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  transition: 0.2s ease;
+}
+
+.calendarDay:hover {
+  transform: scale(1.04);
+}
+
+.calendarDay small {
+  font-size: 9px;
+}
+
+.calendarCompleted {
+  background: #dcfce7;
+  color: #15803d;
+  border-color: #bbf7d0;
+}
+
+.calendarMissed {
+  background: #fff1f2;
+  color: #e11d48;
+  border-color: #ffe4e6;
+}
+
+.calendarToday {
+  background: #eef2ff;
+  color: #4f46e5;
+  border: 2px solid #818cf8;
+}
+
+.calendarFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #eef2f7;
+}
+
+.calendarFooter > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.calendarFooter strong {
+  font-size: 23px;
+  color: #6366f1;
+}
+
+.calendarFooter span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.calendarLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.calendarLegend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.calendarLegend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.legendCompleted {
+  background: #22c55e;
+}
+
+.legendMissed {
+  background: #fb7185;
+}
+
+.legendToday {
+  background: #818cf8;
+}
+
+/* MOTIVATION */
+
+.motivationCard {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 23px;
+  border-radius: 17px;
+  color: white;
+  background: linear-gradient(120deg, #4f46e5, #8b5cf6);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.2);
+}
+
+.motivationIcon {
+  font-size: 38px;
+}
+
+.motivationCard h2 {
+  font-size: 17px;
+  margin: 0 0 7px;
+}
+
+.motivationCard p {
+  margin: 0;
+  color: #e0e7ff;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* LOADING */
+
+.loading {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.loader {
+  width: 38px;
+  height: 38px;
+  border: 4px solid #e0e7ff;
+  border-top-color: #6366f1;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievementGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .habitsPage {
+    padding: 5px 0 25px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .headerIcon {
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .statCard {
+    padding: 13px;
+    gap: 9px;
+  }
+
+  .statIcon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    font-size: 18px;
+  }
+
+  .statCard h2 {
+    font-size: 21px;
+  }
+
+  .progressCard,
+  .formCard,
+  .habitSection,
+  .achievementSection,
+  .analyticsCard,
+  .calendarCard {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .habitCard {
+    flex-wrap: wrap;
+  }
+
+  .habitActions {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .habitActions button {
+    flex: 1;
+  }
+
+  .achievementGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .achievementCard {
+    padding: 15px 9px;
+  }
+
+  .achievementIcon {
+    font-size: 30px;
+  }
+
+  .calendarHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .calendarDay,
+  .calendarEmpty {
+    min-height: 48px;
+  }
+
+  .calendarGrid {
+    gap: 5px;
+  }
+
+  .calendarFooter {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .weeklyChart {
+    gap: 6px;
+  }
+
+  .motivationCard {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievementGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .progressFooter {
+    flex-direction: column;
+  }
+}

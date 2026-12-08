@@ -1,0 +1,694 @@
+/* ===================================
+   GOAL TRACKER - PREMIUM DASHBOARD
+=================================== */
+
+.container {
+  min-height: 100vh;
+  padding: 30px;
+  color: #1e293b;
+  background: #f5f7fc;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.header p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* SUMMARY CARDS */
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffffff, #f8faff);
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+}
+
+.card h3 {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-top: 12px;
+  color: #4f46e5;
+}
+
+/* OVERALL PROGRESS */
+
+.progressBar {
+  width: 100%;
+  height: 12px;
+  background: #e9edf5;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 14px 0;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #4f46e5, #06b6d4);
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+/* FORM CARDS */
+
+.formCard {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+}
+
+.formCard h2 {
+  font-size: 21px;
+  font-weight: 750;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.formCard form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.formCard label {
+  font-size: 14px;
+  font-weight: 650;
+  color: #475569;
+}
+
+.formCard input,
+.formCard textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #dbe2ee;
+  border-radius: 10px;
+  background: #f9fbff;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.formCard input:focus,
+.formCard textarea:focus {
+  border-color: #6366f1;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.formCard textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* BUTTONS */
+
+.buttons,
+.goalButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.buttons button,
+.goalButtons button {
+  border: none;
+  padding: 11px 20px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.buttons button:hover,
+.goalButtons button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(79, 70, 229, 0.25);
+}
+
+.goalButtons button:last-child {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.buttons button:focus-visible,
+.goalButtons button:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.35);
+  outline-offset: 3px;
+}
+
+/* DEADLINE ALERTS */
+
+.deadline {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 750;
+  margin: 5px 0;
+}
+
+.overdue {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.dueToday {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.upcoming {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.completed {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.noDeadline {
+  color: #475569;
+  background: #e2e8f0;
+}
+
+/* ACHIEVEMENT SECTION */
+
+.achievementGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.achievementCard {
+  position: relative;
+  overflow: hidden;
+  padding: 24px 18px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievementCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.1);
+}
+
+.achievementUnlocked {
+  background: linear-gradient(145deg, #ecfdf5, #ffffff);
+  border: 1px solid #86efac;
+  box-shadow: 0 5px 18px rgba(22, 163, 74, 0.08);
+}
+
+.achievementLocked {
+  background: linear-gradient(145deg, #f1f5f9, #ffffff);
+  opacity: 0.75;
+  filter: grayscale(0.5);
+}
+
+.achievementIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  font-size: 38px;
+  box-shadow: 0 5px 15px rgba(15, 23, 42, 0.08);
+}
+
+.achievementCard h3 {
+  font-size: 16px;
+  font-weight: 750;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.achievementCard p {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.achievementCard strong {
+  display: inline-block;
+  font-size: 12px;
+  padding: 7px 13px;
+  border-radius: 30px;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.achievementLocked strong {
+  background: #e2e8f0;
+  color: #64748b;
+}
+
+/* GOAL SECTION */
+
+.goalSection {
+  margin-top: 30px;
+}
+
+.goalSection > h2 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* GOAL GRID */
+
+.goalGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.goalCard {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.goalCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+}
+
+.goalCard h3 {
+  font-size: 20px;
+  font-weight: 750;
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+.goalCard p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.goalCard label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+  margin-top: 12px;
+}
+
+/* STATUS */
+
+.status {
+  display: inline-block;
+  padding: 7px 13px;
+  border-radius: 30px;
+  background: #e0e7ff;
+  color: #4338ca;
+  font-size: 12px;
+  font-weight: 750;
+  margin: 8px 0 15px;
+  text-transform: capitalize;
+}
+
+/* PROGRESS INFORMATION */
+
+.progressInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0 8px;
+  font-size: 14px;
+}
+
+.goalCard input[type="range"] {
+  width: 100%;
+  accent-color: #4f46e5;
+  cursor: pointer;
+  margin: 14px 0;
+}
+
+/* GOAL BUTTONS */
+
+.goalButtons {
+  margin-top: 18px;
+}
+
+/* EMPTY STATE */
+
+.empty {
+  padding: 35px 20px;
+  text-align: center;
+  color: #64748b;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 15px;
+  font-size: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .achievementGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 18px;
+  }
+
+  .header h1 {
+    font-size: 26px;
+  }
+
+  .goalGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .formCard,
+  .goalCard {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 12px;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .achievementGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .card h2 {
+    font-size: 27px;
+  }
+
+  .buttons button,
+  .goalButtons button {
+    width: 100%;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* ===================================
+   GOAL CALENDAR
+=================================== */
+
+.calendarSection {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  border: 1px solid #e8edf5;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+}
+
+.calendarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.calendarHeader h2 {
+  font-size: 22px;
+  color: #1e293b;
+}
+
+.calendarNavigation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.calendarNavigation button {
+  border: none;
+  padding: 9px 15px;
+  border-radius: 9px;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.calendarNavigation button:hover {
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+.calendarNavigation strong {
+  min-width: 130px;
+  text-align: center;
+  color: #334155;
+}
+
+.calendarGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.calendarDayName {
+  text-align: center;
+  padding: 12px 5px;
+  font-weight: 750;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.calendarDate {
+  min-height: 100px;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+  color: #1e293b;
+}
+
+.calendarDate:hover {
+  border-color: #6366f1;
+  background: #eef2ff;
+}
+
+.calendarDate:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.3);
+}
+
+.calendarDateEmpty {
+  min-height: 100px;
+  background: transparent;
+  border: none;
+}
+
+.calendarDateToday {
+  border: 2px solid #6366f1;
+  background: #eef2ff;
+}
+
+.calendarDateSelected {
+  border: 2px solid #4f46e5;
+  background: #e0e7ff;
+}
+
+.calendarDateNumber {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.calendarGoal {
+  display: block;
+  padding: 4px 6px;
+  margin-top: 5px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calendarGoalUpcoming {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.calendarGoalOverdue {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.calendarGoalCompleted {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.calendarMore {
+  display: block;
+  font-size: 10px;
+  color: #64748b;
+  margin-top: 5px;
+}
+
+.calendarLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.calendarLegend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legendUpcoming {
+  background: #16a34a;
+}
+
+.legendOverdue {
+  background: #dc2626;
+}
+
+.legendCompleted {
+  background: #2563eb;
+}
+
+.selectedDateGoals {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.selectedDateGoals h3 {
+  margin-bottom: 15px;
+  color: #1e293b;
+}
+
+@media (max-width: 600px) {
+  .calendarSection {
+    padding: 15px;
+  }
+
+  .calendarGrid {
+    gap: 4px;
+  }
+
+  .calendarDate,
+  .calendarDateEmpty {
+    min-height: 75px;
+    padding: 5px;
+  }
+
+  .calendarGoal {
+    font-size: 8px;
+    padding: 3px;
+  }
+
+  .calendarDayName {
+    font-size: 10px;
+    padding: 8px 2px;
+  }
+
+  .calendarNavigation {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

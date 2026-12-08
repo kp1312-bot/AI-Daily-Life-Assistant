@@ -1,0 +1,529 @@
+.aiChatContainer {
+  max-width: 1250px;
+  margin: auto;
+  padding: 24px;
+  height: calc(100vh - 100px);
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  color: #172033;
+  box-sizing: border-box;
+}
+
+.aiChatHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 22px;
+  background: white;
+  border: 1px solid #e9edf5;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 15px rgba(20, 35, 70, 0.04);
+}
+
+.headerInfo {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.aiAvatar,
+.largeAiAvatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  font-weight: bold;
+}
+
+.aiAvatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  font-size: 24px;
+}
+
+.headerInfo h1 {
+  font-size: 20px;
+  margin: 0 0 5px;
+}
+
+.headerInfo p {
+  color: #8290a5;
+  font-size: 12px;
+  margin: 0;
+}
+
+.onlineDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.headerActions {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.headerButton,
+.clearChatBtn {
+  padding: 10px 13px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.headerButton {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.clearChatBtn {
+  background: #fff1f2;
+  color: #e11d48;
+}
+
+.headerButton:disabled,
+.clearChatBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.chatBox {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  background: #f8faff;
+  border: 1px solid #e9edf5;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.welcomeMessage {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.largeAiAvatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 24px;
+  font-size: 40px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.25);
+}
+
+.welcomeMessage h2 {
+  font-size: 25px;
+  margin: 0 0 10px;
+}
+
+.welcomeMessage > p {
+  color: #8290a5;
+  max-width: 500px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.suggestionGrid {
+  width: 100%;
+  max-width: 720px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.suggestionCard {
+  text-align: left;
+  padding: 17px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: 0.2s ease;
+}
+
+.suggestionCard:hover {
+  border-color: #818cf8;
+  transform: translateY(-3px);
+}
+
+.suggestionCard > span {
+  font-size: 23px;
+}
+
+.suggestionCard strong {
+  color: #334155;
+  font-size: 14px;
+}
+
+.suggestionCard small {
+  color: #8290a5;
+  line-height: 1.5;
+}
+
+.chatConversation {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.chatMessage {
+  display: flex;
+  gap: 12px;
+  max-width: 90%;
+}
+
+.userMessage {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.aiMessage {
+  align-self: flex-start;
+}
+
+.messageAvatar {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e9edff;
+  color: #4f46e5;
+  font-size: 17px;
+}
+
+.userMessage .messageAvatar {
+  background: #dbeafe;
+}
+
+.messageContent {
+  min-width: 0;
+  padding: 13px 16px;
+  background: white;
+  border: 1px solid #e7eaf2;
+  border-radius: 13px;
+  box-shadow: 0 3px 10px rgba(20, 35, 70, 0.03);
+}
+
+.userMessage .messageContent {
+  background: #eef2ff;
+  border-color: #dbe4ff;
+}
+
+.messageTop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 9px;
+}
+
+.messageTop strong {
+  font-size: 12px;
+  color: #334155;
+}
+
+.messageTop span {
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+.messageText {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #475569;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.copyButton {
+  border: none;
+  background: transparent;
+  color: #6366f1;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 9px 0 0;
+}
+
+.typingIndicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.typingBubble {
+  background: white;
+  border: 1px solid #e7eaf2;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  gap: 5px;
+}
+
+.typingBubble span {
+  width: 7px;
+  height: 7px;
+  background: #818cf8;
+  border-radius: 50%;
+  animation: typing 1s infinite ease-in-out;
+}
+
+.typingBubble span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typingBubble span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.typingIndicator small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+@keyframes typing {
+  0%, 60%, 100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-6px);
+  }
+}
+
+.chatError {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  margin-top: 10px;
+  border-radius: 9px;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  color: #be123c;
+  font-size: 13px;
+}
+
+.chatError button {
+  border: none;
+  background: transparent;
+  color: #be123c;
+  cursor: pointer;
+}
+
+.chatInputArea {
+  background: white;
+  border: 1px solid #e9edf5;
+  border-radius: 15px;
+  padding: 15px 18px 9px;
+  margin-top: 15px;
+  box-shadow: 0 4px 15px rgba(20, 35, 70, 0.04);
+}
+
+.chatInputArea textarea {
+  width: 100%;
+  min-height: 45px;
+  max-height: 130px;
+  resize: vertical;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px 5px;
+  box-sizing: border-box;
+}
+
+.chatInputArea textarea:disabled {
+  background: white;
+  cursor: not-allowed;
+}
+
+.sendButton {
+  display: block;
+  margin-left: auto;
+  width: 43px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.sendButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.chatInputArea > p {
+  color: #a0a9b8;
+  font-size: 10px;
+  text-align: center;
+  margin: 9px 0 3px;
+}
+
+@media (max-width: 700px) {
+  .aiChatContainer {
+    padding: 12px;
+    height: calc(100vh - 80px);
+  }
+
+  .aiChatHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .chatBox {
+    padding: 15px;
+  }
+
+  .suggestionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .chatMessage {
+    max-width: 100%;
+  }
+
+  .welcomeMessage h2 {
+    font-size: 21px;
+  }
+
+  .headerActions {
+    width: 100%;
+  }
+}
+/* ATTACHMENT PREVIEW */
+
+.attachmentPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.attachmentItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 260px;
+  padding: 10px;
+  background: #f1f5ff;
+  border: 1px solid #dbe4ff;
+  border-radius: 10px;
+}
+
+.attachmentIcon {
+  font-size: 25px;
+}
+
+.attachmentDetails {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.attachmentDetails strong {
+  font-size: 12px;
+  color: #334155;
+  overflow-wrap: anywhere;
+}
+
+.attachmentDetails small {
+  font-size: 10px;
+  color: #8290a5;
+  margin-top: 4px;
+}
+
+.attachmentItem button {
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.attachmentItem button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* INPUT ACTIONS */
+
+.inputActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.attachButton {
+  padding: 10px 14px;
+  background: #eef2ff;
+  color: #4f46e5;
+  border: 1px solid #c7d2fe;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.attachButton:hover {
+  background: #e0e7ff;
+}
+
+.attachButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fileHint {
+  color: #94a3b8;
+  font-size: 10px;
+  flex: 1;
+}
+
+.inputActions .sendButton {
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .inputActions {
+    gap: 8px;
+  }
+
+  .fileHint {
+    width: 100%;
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .attachmentItem {
+    max-width: 100%;
+  }
+}

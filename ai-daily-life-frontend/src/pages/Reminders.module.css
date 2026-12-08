@@ -1,0 +1,623 @@
+
+/* ==============================
+   MAIN PAGE
+============================== */
+
+.remindersPage {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  color: var(--text-primary, #1e293b);
+  background: var(--background, #f8fafc);
+  box-sizing: border-box;
+}
+
+.remindersPage * {
+  box-sizing: border-box;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.header p {
+  color: var(--text-secondary, #64748b);
+  font-size: 15px;
+  margin: 0;
+}
+
+.notificationButton {
+  border: none;
+  border-radius: 12px;
+  padding: 13px 20px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(99, 102, 241, 0.2);
+}
+
+.notificationButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+}
+
+/* ==============================
+   ERROR MESSAGE
+============================== */
+
+.errorMessage {
+  padding: 15px 18px;
+  margin-bottom: 22px;
+  border-radius: 12px;
+  background: #fee2e2;
+  color: #991b1b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.errorMessage button {
+  border: none;
+  background: #dc2626;
+  color: white;
+  border-radius: 7px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* ==============================
+   STATISTICS
+============================== */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.statCard {
+  background: var(--card-background, #ffffff);
+  padding: 23px;
+  border-radius: 17px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+  transition: 0.3s;
+  min-width: 0;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.statIcon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+  border-radius: 12px;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.statCard h2 {
+  font-size: 28px;
+  margin: 0 0 5px;
+  font-weight: 800;
+}
+
+.statCard p {
+  color: var(--text-secondary, #64748b);
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ==============================
+   COMMON CARDS
+============================== */
+
+.createCard,
+.searchSection,
+.savedSection {
+  background: var(--card-background, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.035);
+}
+
+.sectionHeader,
+.listHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.sectionHeader h2,
+.searchSection h2,
+.listHeader h2 {
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0 0 7px;
+}
+
+.sectionHeader p,
+.searchSection p,
+.listHeader p {
+  color: var(--text-secondary, #64748b);
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ==============================
+   PROGRESS BAR
+============================== */
+
+.progressTrack {
+  width: 100%;
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #6366f1, #a78bfa);
+  transition: width 0.5s ease;
+}
+
+/* ==============================
+   FORM
+============================== */
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+  min-width: 0;
+}
+
+.formGroup label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary, #334155);
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select,
+.searchSection input,
+.formRow select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-radius: 10px;
+  background: var(--input-background, #ffffff);
+  color: var(--text-primary, #1e293b);
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus,
+.formGroup select:focus,
+.searchSection input:focus,
+.formRow select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.formGroup select {
+  cursor: pointer;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.formButtons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.saveButton,
+.cancelButton {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.saveButton {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+}
+
+.saveButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(99, 102, 241, 0.25);
+}
+
+.saveButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cancelButton {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.cancelButton:hover {
+  background: #cbd5e1;
+}
+
+/* ==============================
+   SEARCH AND FILTERS
+============================== */
+
+.searchSection {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.searchSection input {
+  width: 100%;
+}
+
+.searchSection .formRow {
+  width: 100%;
+}
+
+.searchSection .formRow select {
+  cursor: pointer;
+}
+
+/* ==============================
+   REMINDER GRID
+============================== */
+
+.remindersGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.reminderCard {
+  background: var(--card-background, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 16px;
+  padding: 21px;
+  transition: 0.3s;
+  min-width: 0;
+  animation: fadeIn 0.4s ease;
+}
+
+.reminderCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  border-color: #a5b4fc;
+}
+
+.completedCard {
+  opacity: 0.75;
+  background: var(--completed-background, #f8fafc);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.reminderIcon {
+  width: 42px;
+  height: 42px;
+  background: #eef2ff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+}
+
+.reminderCard h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  color: var(--text-secondary, #64748b);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 42px;
+  margin-bottom: 17px;
+  overflow-wrap: anywhere;
+}
+
+.reminderDate {
+  padding: 11px;
+  background: var(--secondary-background, #f8fafc);
+  border-radius: 9px;
+  color: var(--text-secondary, #475569);
+  font-size: 12px;
+  margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+
+.reminderMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.reminderMeta span {
+  padding: 7px 10px;
+  background: var(--secondary-background, #f1f5f9);
+  color: var(--text-secondary, #475569);
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* ==============================
+   STATUS BADGES
+============================== */
+
+.status {
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.upcoming {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.overdue {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* ==============================
+   ACTION BUTTONS
+============================== */
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  flex: 1;
+  min-width: 75px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.95);
+}
+
+.completeButton {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.editButton {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.deleteButton {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* ==============================
+   EMPTY STATE
+============================== */
+
+.emptyState {
+  padding: 60px 20px;
+  text-align: center;
+  border: 2px dashed var(--border-color, #cbd5e1);
+  border-radius: 15px;
+}
+
+.emptyIcon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.emptyState h3 {
+  font-size: 19px;
+  margin: 0 0 10px;
+}
+
+.emptyState p {
+  color: var(--text-secondary, #64748b);
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ==============================
+   ANIMATION
+============================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 1100px) {
+  .statsGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .remindersGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 700px) {
+  .remindersPage {
+    padding: 17px;
+  }
+
+  .header {
+    align-items: flex-start;
+  }
+
+  .notificationButton {
+    width: 100%;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .statCard {
+    padding: 17px;
+  }
+
+  .statCard h2 {
+    font-size: 24px;
+  }
+
+  .createCard,
+  .searchSection,
+  .savedSection {
+    padding: 18px;
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .remindersGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .sectionHeader h2,
+  .searchSection h2,
+  .listHeader h2 {
+    font-size: 18px;
+  }
+
+  .actions button {
+    min-width: 0;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 380px) {
+  .remindersPage {
+    padding: 12px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+}
