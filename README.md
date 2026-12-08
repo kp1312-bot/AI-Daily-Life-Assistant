@@ -1,60 +1,37 @@
 # AI Daily Life Assistant
 
-An AI-powered full-stack web application designed to help users manage their daily activities, improve productivity, track goals, and improve English communication.
+An AI-powered full-stack web application that helps users manage daily activities and improve productivity.
 
 ## Technologies Used
 
-### Frontend
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-
-### Backend
 - Python
 - Django
 - Django REST Framework
+- React.js
+- JavaScript
+- HTML
+- CSS
 - SQLite3
-- JWT Authentication
-
-### AI Integration
-- Gemini API
+- Gemini AI
 - Tavily API
 
-## Main Features
+## Features
 
-- User Registration and Login
-- Personal Dashboard
-- Task Management
-- Notes Management
-- Reminders
-- Calendar
-- Habit Tracker
-- Daily Journal
-- Goal Tracker
-- Expense Tracker
-- Pomodoro Timer
-- Analytics
-- AI Chat Assistant
-- English Communication Assistant
-- AI Speaking Coach
-- Daily Routine Management
-
-## Security
-
-- JWT Authentication
-- User-specific data management
-- Protected API endpoints
-- Environment variables for API keys and secret settings
-
-## Project Structure
-
-- `AI_Daily_Life/` – Django project settings
-- `assistant/` – Main application
-- `authen/` – Authentication
-- `expenses/` – Expense management
-- `goals/` – Goal management
-- `ai-daily-life-frontend/` – React frontend
+1. User Registration and Login
+2. Dashboard
+3. Task Management
+4. Notes
+5. Reminders
+6. Calendar
+7. Habit Tracker
+8. Daily Journal
+9. Goal Tracker
+10. Expense Tracker
+11. Pomodoro Timer
+12. Analytics
+13. AI Chat Assistant
+14. English Communication Assistant
+15. AI Speaking Coach
 
 ## Developer
 
