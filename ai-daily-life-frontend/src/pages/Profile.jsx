@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 import styles from "./Profile.module.css";
 
-const API_URL = "http://127.0.0.1:8000/api/auth/";
+const API_URL = "https://ai-daily-life-assistant-79rl.onrender.com/api/auth/";
 
 function Profile() {
   const [profile, setProfile] = useState(null);
