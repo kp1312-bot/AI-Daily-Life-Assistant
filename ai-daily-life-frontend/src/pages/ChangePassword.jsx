@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import axios from "axios";
 import styles from "./ChangePassword.module.css";
 
-const API_URL = "http://127.0.0.1:8000/api/auth/change-password/";
+const API_URL = "https://ai-daily-life-assistant-79rl.onrender.com/api/auth/change-password/";
 
 function ChangePassword() {
   const [oldPassword, setOldPassword] = useState("");
