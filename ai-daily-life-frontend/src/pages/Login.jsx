@@ -19,7 +19,7 @@ function Login() {
 
     try {
       const response = await axios.post(
-        "http://127.0.0.1:8000/api/auth/login/",
+        "https://ai-daily-life-assistant-79rl.onrender.com/api/auth/login/",
         {
           username: username.trim(),
           password: password,
