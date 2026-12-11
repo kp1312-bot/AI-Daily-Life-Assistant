@@ -4,7 +4,7 @@ import axios from "axios";
 import styles from "./Expenses.module.css";
 import ExpenseCharts from "./ExpenseCharts";
 
-const API_URL = "http://127.0.0.1:8000/api/expenses/";
+const API_URL = "https://ai-daily-life-assistant-79rl.onrender.com/api/expenses/";
 
 function Expenses() {
   const [transactions, setTransactions] = useState([]);
