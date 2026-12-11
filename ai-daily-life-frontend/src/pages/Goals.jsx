@@ -4,7 +4,7 @@ import axios from "axios";
 import GoalAnalytics from "./GoalAnalytics";
 import styles from "./Goals.module.css";
 
-const API_URL = "http://127.0.0.1:8000/api/goals/";
+const API_URL = "https://ai-daily-life-assistant-79rl.onrender.com/api/goals/";
 
 const categories = [
   { value: "career", label: "Career" },
