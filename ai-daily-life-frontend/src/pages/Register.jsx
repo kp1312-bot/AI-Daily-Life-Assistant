@@ -22,7 +22,7 @@ function Register() {
 
     try {
       await axios.post(
-        "http://127.0.0.1:8000/api/auth/register/",
+        "https://ai-daily-life-assistant-79rl.onrender.com/api/auth/register/",,
         {
           username,
           email,
